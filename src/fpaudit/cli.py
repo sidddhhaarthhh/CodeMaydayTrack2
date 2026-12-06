@@ -95,9 +95,16 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(
             f"Validated {rep.total_plans} plans: {rep.accepted} accepted, "
             f"{rep.rejected} rejected | determinism={rep.determinism_passed} | "
-            f"mutation={rep.mutation_check_passed}"
+            f"mutation={rep.mutation_check_passed} | negative_controls={rep.negative_controls_passed}"
         )
-        return 0 if rep.accepted > 0 and rep.determinism_passed and rep.mutation_check_passed else 1
+        return (
+            0
+            if rep.accepted > 0
+            and rep.determinism_passed
+            and rep.mutation_check_passed
+            and rep.negative_controls_passed
+            else 1
+        )
 
     if args.command == "build-questions":
         from fpaudit.questions import build_questions

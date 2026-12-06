@@ -1,1 +1,7 @@
-# 0 validation failures recorded.
+# Normal-run validation failures: 0
+
+# Negative-control rejections (4 deliberately corrupted valid plans):
+[REJECTED] neg_01_door_swing (Flipped exit door D_EX1 swing inward against egress): truth_mismatch, injection_mismatch(intended=[],detected=['DOOR_SWING_OBSTRUCTION'])
+[REJECTED] neg_02_corridor_width (Shortened corridor C1 clear width to 24 in (< 44 in)): truth_mismatch, injection_mismatch(intended=[],detected=['CLEARANCE_WIDTH'])
+[REJECTED] neg_03_remove_second_exit (Removed second exit door D_R1_2 from Room R1 (requires_two_exits=True)): truth_mismatch, injection_mismatch(intended=[],detected=['DEAD_END'])
+[REJECTED] neg_04_travel_distance (Moved exit door D_EX1 past max_travel_distance_ft (200 ft)): truth_mismatch, injection_mismatch(intended=[],detected=['TRAVEL_DISTANCE'])

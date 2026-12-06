@@ -13,6 +13,7 @@
 2. **Walkable Travel Distance Definition:** Travel distance from a room is measured from the room's farthest corner to its door, plus the shortest `networkx` path along corridor centerlines to the nearest `EXIT`.
 3. **Door Swing Modelling:** Each door's 90-degree swing arc is modelled as a 16-segment `shapely` quarter-circle polygon. Exit doors swinging against `egress_direction` are flagged immediately; interior doors are flagged if their swing arc intrudes into a corridor and reduces remaining clear width below `min_accessible_route_width_in`.
 4. **Offline Demo Baselines:** Because no API credentials are bundled, `make demo` evaluates three zero-credential adapters (`mock`, `random`, `majority`) to verify the full pipeline end to end. Real multimodal evaluation is supported via `make eval-real` when `ANTHROPIC_API_KEY` is exported.
+5. **Validation Rejections & Negative Controls:** In a normal generation run, 0 plans are rejected because the violation injector and rule engine share the same geometry model (`src/fpaudit/models.py`) and coordinate conventions. To prove the validation gates actively catch inconsistencies, `fpaudit validate` also runs 4 **negative controls** (deliberately corrupting valid plans by flipping an exit door swing, narrowing a corridor below 44 in, removing a required second exit, and moving an exit door past `max_travel_distance_ft`) and logs their rejections to `validation/failures.log` and `validation/summary.md`.
 
 ## 3. Reused Components & Pinned Stack
 
