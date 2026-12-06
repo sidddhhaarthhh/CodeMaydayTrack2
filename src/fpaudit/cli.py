@@ -99,8 +99,29 @@ def main(argv: Sequence[str] | None = None) -> int:
         )
         return 0 if rep.accepted > 0 and rep.determinism_passed and rep.mutation_check_passed else 1
 
-    print(f"fpaudit: '{args.command}' is scaffolded and ready for implementation.")
-    return 0
+    if args.command == "build-questions":
+        from fpaudit.questions import build_questions
+
+        qs = build_questions(args.in_dir, args.out)
+        print(f"Built {len(qs)} visual QA tasks -> {args.out}")
+        return 0
+
+    if args.command == "evaluate":
+        from fpaudit.evaluator import evaluate_adapters
+
+        names = [a.strip() for a in args.adapters.split(",") if a.strip()]
+        res = evaluate_adapters(args.questions, names, seed=args.seed, out_path=args.out)
+        print(f"Evaluated {len(names)} adapters on {res['num_questions']} questions -> {args.out}")
+        return 0
+
+    if args.command == "report":
+        from fpaudit.reporter import write_reports
+
+        write_reports(args.results, args.findings, args.dashboard)
+        print(f"Wrote findings -> {args.findings} and dashboard -> {args.dashboard}")
+        return 0
+
+    return 1
 
 
 if __name__ == "__main__":
