@@ -15,9 +15,9 @@ def test_configs_exist_and_parse():
     assert set(diff["presets"].keys()) == {"easy", "medium", "hard"}
 
 
-def test_cli_subcommands_parse():
+def test_cli_subcommands_parse(tmp_path):
     parser = build_parser()
     for cmd in ["generate", "validate", "build-questions", "evaluate", "report"]:
         ns = parser.parse_args([cmd])
         assert ns.command == cmd
-    assert main(["generate"]) == 0
+    assert main(["generate", "--num-plans", "2", "--out", str(tmp_path / "gen")]) == 0

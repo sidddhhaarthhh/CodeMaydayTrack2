@@ -47,6 +47,58 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: Sequence[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
+
+    if args.command == "generate":
+        import json
+        from pathlib import Path
+        from fpaudit.generator import generate_dataset, load_difficulty_presets
+        from fpaudit.renderer import render_floorplan
+        from fpaudit.rules import RuleConfig, audit_floorplan
+        from fpaudit.validator import PlanRecord
+
+        out_dir = Path(args.out)
+        (out_dir / "plans").mkdir(parents=True, exist_ok=True)
+        (out_dir / "truth").mkdir(parents=True, exist_ok=True)
+        (out_dir / "images").mkdir(parents=True, exist_ok=True)
+
+        rules = RuleConfig.from_yaml(args.rules)
+        presets = load_difficulty_presets(args.difficulty)
+        plans = generate_dataset(args.num_plans, args.seed, rules, presets)
+
+        manifest = []
+        for p in plans:
+            pp = out_dir / "plans" / f"{p.plan_id}.json"
+            tp = out_dir / "truth" / f"{p.plan_id}.json"
+            ip = out_dir / "images" / f"{p.plan_id}.png"
+            pp.write_text(p.model_dump_json(indent=2), encoding="utf-8")
+            truth = audit_floorplan(p, rules)
+            tp.write_text(truth.model_dump_json(indent=2), encoding="utf-8")
+            rm = render_floorplan(p, ip)
+            manifest.append(
+                PlanRecord(
+                    plan_id=p.plan_id,
+                    difficulty=p.difficulty,
+                    paired_with=p.paired_with,
+                    plan_path=str(pp.as_posix()),
+                    truth_path=str(tp.as_posix()),
+                    render_meta=rm,
+                ).model_dump()
+            )
+        (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+        print(f"Generated {len(plans)} floorplans in {out_dir}")
+        return 0
+
+    if args.command == "validate":
+        from fpaudit.validator import validate_dataset
+
+        rep = validate_dataset(args.in_dir, args.rules, args.out)
+        print(
+            f"Validated {rep.total_plans} plans: {rep.accepted} accepted, "
+            f"{rep.rejected} rejected | determinism={rep.determinism_passed} | "
+            f"mutation={rep.mutation_check_passed}"
+        )
+        return 0 if rep.accepted > 0 and rep.determinism_passed and rep.mutation_check_passed else 1
+
     print(f"fpaudit: '{args.command}' is scaffolded and ready for implementation.")
     return 0
 
