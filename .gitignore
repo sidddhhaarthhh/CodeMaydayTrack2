@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Generated working outputs (samples/ and validation/ are committed)
+outputs/
+*.tmp
+
+# Unrelated workspace directory
+repos/

@@ -1,0 +1,42 @@
+# Difficulty & Visual Degradation Presets for Procedural Floorplan Rendering
+# Used by generator and renderer to vary visual and structural complexity.
+
+presets:
+  easy:
+    room_count_min: 4
+    room_count_max: 6
+    simultaneous_violations_min: 1
+    simultaneous_violations_max: 1
+    scale_bar_style: imperial   # imperial | metric | none
+    rotation_deg: 0.0
+    label_density: full         # full | minimal | none
+    scan_noise_std: 0.0
+    blur_radius: 0.0
+    line_weight_jitter: 0.0
+    distractor_furniture: false
+
+  medium:
+    room_count_min: 6
+    room_count_max: 9
+    simultaneous_violations_min: 1
+    simultaneous_violations_max: 2
+    scale_bar_style: imperial
+    rotation_deg: 90.0          # sampled from [0, 90, 180, 270] or arbitrary
+    label_density: full
+    scan_noise_std: 4.0
+    blur_radius: 0.4
+    line_weight_jitter: 0.25
+    distractor_furniture: true
+
+  hard:
+    room_count_min: 8
+    room_count_max: 12
+    simultaneous_violations_min: 2
+    simultaneous_violations_max: 3
+    scale_bar_style: metric
+    rotation_deg: 15.0          # arbitrary tilt
+    label_density: minimal
+    scan_noise_std: 10.0
+    blur_radius: 0.9
+    line_weight_jitter: 0.5
+    distractor_furniture: true

@@ -1,0 +1,20 @@
+# Benchmark Rule Set for Procedural 2D Floorplan Egress & Accessibility Auditing
+# DISCLAIMER: These are simplified, illustrative benchmark thresholds ONLY.
+# They do NOT constitute legal, architectural, or building-code compliance advice.
+# Real-world limits vary by occupancy group, sprinklering, construction type, and jurisdiction.
+
+version: "1.0"
+
+thresholds:
+  # Maximum walkable travel distance from any room's farthest point to nearest exit (feet)
+  max_travel_distance_ft: 200.0
+  # Minimum clear corridor width for egress (inches)
+  min_corridor_width_in: 44.0
+  # Minimum accessible route width (inches)
+  min_accessible_route_width_in: 36.0
+  # Minimum clear door opening width (inches)
+  min_door_clear_width_in: 32.0
+  # Maximum dead-end corridor length (feet)
+  max_dead_end_ft: 20.0
+  # Optional wheelchair turning circle diameter (inches)
+  wheelchair_turning_circle_in: 60.0
