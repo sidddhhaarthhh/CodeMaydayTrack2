@@ -1,0 +1,1304 @@
+[
+  {
+    "question_id": "Q0001",
+    "question_type": "detect",
+    "plan_id": "plan_001_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "TRAVEL_DISTANCE"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0002",
+    "question_type": "count",
+    "plan_id": "plan_001_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0003",
+    "question_type": "localise",
+    "plan_id": "plan_001_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0004",
+    "question_type": "measure",
+    "plan_id": "plan_001_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 241.65
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0005",
+    "question_type": "paired_compare",
+    "plan_id": "plan_001_easy_fixed__vs__plan_001_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_fixed.png",
+      "outputs/demo/images/plan_001_easy_viol.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "A"
+    },
+    "metadata": {
+      "plan_a": "plan_001_easy_fixed",
+      "plan_b": "plan_001_easy_viol"
+    }
+  },
+  {
+    "question_id": "Q0006",
+    "question_type": "detect",
+    "plan_id": "plan_001_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0007",
+    "question_type": "count",
+    "plan_id": "plan_001_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0008",
+    "question_type": "measure",
+    "plan_id": "plan_001_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_001_easy_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 63.65
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0009",
+    "question_type": "detect",
+    "plan_id": "plan_002_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "DOOR_SWING_OBSTRUCTION",
+        "TRAVEL_DISTANCE"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0010",
+    "question_type": "count",
+    "plan_id": "plan_002_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 1
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0011",
+    "question_type": "localise",
+    "plan_id": "plan_002_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "D_EX1",
+        "R1",
+        "R2",
+        "R3",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0012",
+    "question_type": "measure",
+    "plan_id": "plan_002_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 239.0
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0013",
+    "question_type": "paired_compare",
+    "plan_id": "plan_002_medium_fixed__vs__plan_002_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_viol.png",
+      "outputs/demo/images/plan_002_medium_fixed.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "B"
+    },
+    "metadata": {
+      "plan_a": "plan_002_medium_viol",
+      "plan_b": "plan_002_medium_fixed"
+    }
+  },
+  {
+    "question_id": "Q0014",
+    "question_type": "detect",
+    "plan_id": "plan_002_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0015",
+    "question_type": "count",
+    "plan_id": "plan_002_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0016",
+    "question_type": "measure",
+    "plan_id": "plan_002_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_002_medium_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 109.0
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0017",
+    "question_type": "detect",
+    "plan_id": "plan_003_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "CLEARANCE_WIDTH",
+        "TRAVEL_DISTANCE"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0018",
+    "question_type": "count",
+    "plan_id": "plan_003_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0019",
+    "question_type": "localise",
+    "plan_id": "plan_003_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "C1",
+        "R1",
+        "R2",
+        "R3",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0020",
+    "question_type": "measure",
+    "plan_id": "plan_003_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 239.23
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0021",
+    "question_type": "paired_compare",
+    "plan_id": "plan_003_hard_fixed__vs__plan_003_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_viol.png",
+      "outputs/demo/images/plan_003_hard_fixed.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "B"
+    },
+    "metadata": {
+      "plan_a": "plan_003_hard_viol",
+      "plan_b": "plan_003_hard_fixed"
+    }
+  },
+  {
+    "question_id": "Q0022",
+    "question_type": "detect",
+    "plan_id": "plan_003_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0023",
+    "question_type": "count",
+    "plan_id": "plan_003_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0024",
+    "question_type": "measure",
+    "plan_id": "plan_003_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_003_hard_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 101.12
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0025",
+    "question_type": "detect",
+    "plan_id": "plan_004_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "DEAD_END"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0026",
+    "question_type": "count",
+    "plan_id": "plan_004_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0027",
+    "question_type": "localise",
+    "plan_id": "plan_004_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "C_DE"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0028",
+    "question_type": "measure",
+    "plan_id": "plan_004_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 63.65
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0029",
+    "question_type": "paired_compare",
+    "plan_id": "plan_004_easy_fixed__vs__plan_004_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_viol.png",
+      "outputs/demo/images/plan_004_easy_fixed.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "B"
+    },
+    "metadata": {
+      "plan_a": "plan_004_easy_viol",
+      "plan_b": "plan_004_easy_fixed"
+    }
+  },
+  {
+    "question_id": "Q0030",
+    "question_type": "detect",
+    "plan_id": "plan_004_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0031",
+    "question_type": "count",
+    "plan_id": "plan_004_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0032",
+    "question_type": "measure",
+    "plan_id": "plan_004_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_004_easy_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 63.65
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0033",
+    "question_type": "detect",
+    "plan_id": "plan_005_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "TRAVEL_DISTANCE"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0034",
+    "question_type": "count",
+    "plan_id": "plan_005_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0035",
+    "question_type": "localise",
+    "plan_id": "plan_005_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0036",
+    "question_type": "measure",
+    "plan_id": "plan_005_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 239.89
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0037",
+    "question_type": "paired_compare",
+    "plan_id": "plan_005_medium_fixed__vs__plan_005_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_fixed.png",
+      "outputs/demo/images/plan_005_medium_viol.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "A"
+    },
+    "metadata": {
+      "plan_a": "plan_005_medium_fixed",
+      "plan_b": "plan_005_medium_viol"
+    }
+  },
+  {
+    "question_id": "Q0038",
+    "question_type": "detect",
+    "plan_id": "plan_005_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0039",
+    "question_type": "count",
+    "plan_id": "plan_005_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0040",
+    "question_type": "measure",
+    "plan_id": "plan_005_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_005_medium_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 89.89
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0041",
+    "question_type": "detect",
+    "plan_id": "plan_006_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "DOOR_SWING_OBSTRUCTION",
+        "TRAVEL_DISTANCE"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0042",
+    "question_type": "count",
+    "plan_id": "plan_006_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 1
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0043",
+    "question_type": "localise",
+    "plan_id": "plan_006_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "D_EX1",
+        "R1",
+        "R2",
+        "R3",
+        "R5",
+        "R6",
+        "R7"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0044",
+    "question_type": "measure",
+    "plan_id": "plan_006_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 239.89
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0045",
+    "question_type": "paired_compare",
+    "plan_id": "plan_006_hard_fixed__vs__plan_006_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_fixed.png",
+      "outputs/demo/images/plan_006_hard_viol.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "A"
+    },
+    "metadata": {
+      "plan_a": "plan_006_hard_fixed",
+      "plan_b": "plan_006_hard_viol"
+    }
+  },
+  {
+    "question_id": "Q0046",
+    "question_type": "detect",
+    "plan_id": "plan_006_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0047",
+    "question_type": "count",
+    "plan_id": "plan_006_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0048",
+    "question_type": "measure",
+    "plan_id": "plan_006_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_006_hard_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 75.89
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0049",
+    "question_type": "detect",
+    "plan_id": "plan_007_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "DOOR_SWING_OBSTRUCTION"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0050",
+    "question_type": "count",
+    "plan_id": "plan_007_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 1
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0051",
+    "question_type": "localise",
+    "plan_id": "plan_007_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "D_EX1"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0052",
+    "question_type": "measure",
+    "plan_id": "plan_007_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 53.12
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0053",
+    "question_type": "paired_compare",
+    "plan_id": "plan_007_easy_fixed__vs__plan_007_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_fixed.png",
+      "outputs/demo/images/plan_007_easy_viol.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "A"
+    },
+    "metadata": {
+      "plan_a": "plan_007_easy_fixed",
+      "plan_b": "plan_007_easy_viol"
+    }
+  },
+  {
+    "question_id": "Q0054",
+    "question_type": "detect",
+    "plan_id": "plan_007_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0055",
+    "question_type": "count",
+    "plan_id": "plan_007_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0056",
+    "question_type": "measure",
+    "plan_id": "plan_007_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_007_easy_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 53.12
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0057",
+    "question_type": "detect",
+    "plan_id": "plan_008_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "DEAD_END",
+        "DOOR_SWING_OBSTRUCTION"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0058",
+    "question_type": "count",
+    "plan_id": "plan_008_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 1
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0059",
+    "question_type": "localise",
+    "plan_id": "plan_008_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "C_DE",
+        "D_EX1"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0060",
+    "question_type": "measure",
+    "plan_id": "plan_008_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 75.89
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0061",
+    "question_type": "paired_compare",
+    "plan_id": "plan_008_medium_fixed__vs__plan_008_medium_viol",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_viol.png",
+      "outputs/demo/images/plan_008_medium_fixed.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "B"
+    },
+    "metadata": {
+      "plan_a": "plan_008_medium_viol",
+      "plan_b": "plan_008_medium_fixed"
+    }
+  },
+  {
+    "question_id": "Q0062",
+    "question_type": "detect",
+    "plan_id": "plan_008_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0063",
+    "question_type": "count",
+    "plan_id": "plan_008_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0064",
+    "question_type": "measure",
+    "plan_id": "plan_008_medium_fixed",
+    "difficulty": "medium",
+    "image_paths": [
+      "outputs/demo/images/plan_008_medium_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 75.89
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0065",
+    "question_type": "detect",
+    "plan_id": "plan_009_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "DEAD_END",
+        "DOOR_SWING_OBSTRUCTION",
+        "TRAVEL_DISTANCE"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0066",
+    "question_type": "count",
+    "plan_id": "plan_009_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 1
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0067",
+    "question_type": "localise",
+    "plan_id": "plan_009_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "C_DE",
+        "D_EX1",
+        "R1",
+        "R2",
+        "R3",
+        "R7",
+        "R8",
+        "R9"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0068",
+    "question_type": "measure",
+    "plan_id": "plan_009_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 240.64
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0069",
+    "question_type": "paired_compare",
+    "plan_id": "plan_009_hard_fixed__vs__plan_009_hard_viol",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_viol.png",
+      "outputs/demo/images/plan_009_hard_fixed.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "B"
+    },
+    "metadata": {
+      "plan_a": "plan_009_hard_viol",
+      "plan_b": "plan_009_hard_fixed"
+    }
+  },
+  {
+    "question_id": "Q0070",
+    "question_type": "detect",
+    "plan_id": "plan_009_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0071",
+    "question_type": "count",
+    "plan_id": "plan_009_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0072",
+    "question_type": "measure",
+    "plan_id": "plan_009_hard_fixed",
+    "difficulty": "hard",
+    "image_paths": [
+      "outputs/demo/images/plan_009_hard_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 128.64
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0073",
+    "question_type": "detect",
+    "plan_id": "plan_010_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_viol.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": true,
+      "violation_types": [
+        "CLEARANCE_WIDTH"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0074",
+    "question_type": "count",
+    "plan_id": "plan_010_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_viol.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0075",
+    "question_type": "localise",
+    "plan_id": "plan_010_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_viol.png"
+    ],
+    "prompt": "Which labeled room, corridor, or door ID(s) have a code violation in this plan? Return strict JSON only: {\"element_ids\": [str, ...]}.",
+    "reference_answer": {
+      "element_ids": [
+        "C1"
+      ]
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0076",
+    "question_type": "measure",
+    "plan_id": "plan_010_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_viol.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 60.1
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  },
+  {
+    "question_id": "Q0077",
+    "question_type": "paired_compare",
+    "plan_id": "plan_010_easy_fixed__vs__plan_010_easy_viol",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_viol.png",
+      "outputs/demo/images/plan_010_easy_fixed.png"
+    ],
+    "prompt": "Compare Plan A (first image) and Plan B (second image). Which plan is compliant with all fire-egress and accessibility rules? Return strict JSON only: {\"compliant_plan\": \"A\" | \"B\"}.",
+    "reference_answer": {
+      "compliant_plan": "B"
+    },
+    "metadata": {
+      "plan_a": "plan_010_easy_viol",
+      "plan_b": "plan_010_easy_fixed"
+    }
+  },
+  {
+    "question_id": "Q0078",
+    "question_type": "detect",
+    "plan_id": "plan_010_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_fixed.png"
+    ],
+    "prompt": "Audit this 2D floorplan for fire-egress and accessibility violations (TRAVEL_DISTANCE, DOOR_SWING_OBSTRUCTION, CLEARANCE_WIDTH, DEAD_END). Return strict JSON only: {\"has_violation\": bool, \"violation_types\": [str, ...]}.",
+    "reference_answer": {
+      "has_violation": false,
+      "violation_types": []
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0079",
+    "question_type": "count",
+    "plan_id": "plan_010_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_fixed.png"
+    ],
+    "prompt": "How many DOOR_SWING_OBSTRUCTION violations are present in this floorplan? Return strict JSON only: {\"count\": int}.",
+    "reference_answer": {
+      "count": 0
+    },
+    "metadata": {}
+  },
+  {
+    "question_id": "Q0080",
+    "question_type": "measure",
+    "plan_id": "plan_010_easy_fixed",
+    "difficulty": "easy",
+    "image_paths": [
+      "outputs/demo/images/plan_010_easy_fixed.png"
+    ],
+    "prompt": "What is the shortest walkable travel distance from Room R1 (farthest corner) to the nearest EXIT, in feet? Return strict JSON only: {\"distance_ft\": float}.",
+    "reference_answer": {
+      "distance_ft": 61.89
+    },
+    "metadata": {
+      "room_id": "R1"
+    }
+  }
+]

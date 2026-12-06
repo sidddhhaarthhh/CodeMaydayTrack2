@@ -1,0 +1,162 @@
+{
+  "num_questions": 80,
+  "seed": 42,
+  "adapters": {
+    "mock": {
+      "parse_failures": 0,
+      "parse_failure_rate": 0.0,
+      "parse_failure_log": [],
+      "detect_binary_acc": 0.85,
+      "detect_macro_f1": 0.7625,
+      "per_violation_type": {
+        "TRAVEL_DISTANCE": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "tp": 4,
+          "fp": 0,
+          "fn": 2
+        },
+        "DOOR_SWING_OBSTRUCTION": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "tp": 3,
+          "fp": 0,
+          "fn": 2
+        },
+        "CLEARANCE_WIDTH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "DEAD_END": {
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "count_exact_acc": 0.75,
+      "localise_exact_acc": 0.8,
+      "measure_mae_ft": 11.95,
+      "measure_mre": 0.1118,
+      "measure_within_tol_acc": 0.9,
+      "paired_compare_acc": 0.7,
+      "accuracy_by_difficulty": {
+        "easy": 0.9375,
+        "hard": 0.6667,
+        "medium": 0.7083
+      }
+    },
+    "random": {
+      "parse_failures": 0,
+      "parse_failure_rate": 0.0,
+      "parse_failure_log": [],
+      "detect_binary_acc": 0.4,
+      "detect_macro_f1": 0.05,
+      "per_violation_type": {
+        "TRAVEL_DISTANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 5,
+          "fn": 6
+        },
+        "DOOR_SWING_OBSTRUCTION": {
+          "precision": 0.2,
+          "recall": 0.2,
+          "f1": 0.2,
+          "tp": 1,
+          "fp": 4,
+          "fn": 4
+        },
+        "CLEARANCE_WIDTH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 5,
+          "fn": 2
+        },
+        "DEAD_END": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 3
+        }
+      },
+      "count_exact_acc": 0.5,
+      "localise_exact_acc": 0.1,
+      "measure_mae_ft": 79.42,
+      "measure_mre": 0.8527,
+      "measure_within_tol_acc": 0.1,
+      "paired_compare_acc": 0.7,
+      "accuracy_by_difficulty": {
+        "easy": 0.2812,
+        "hard": 0.375,
+        "medium": 0.2083
+      }
+    },
+    "majority": {
+      "parse_failures": 0,
+      "parse_failure_rate": 0.0,
+      "parse_failure_log": [],
+      "detect_binary_acc": 0.5,
+      "detect_macro_f1": 0.0,
+      "per_violation_type": {
+        "TRAVEL_DISTANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 6
+        },
+        "DOOR_SWING_OBSTRUCTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "CLEARANCE_WIDTH": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "DEAD_END": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        }
+      },
+      "count_exact_acc": 0.75,
+      "localise_exact_acc": 0.1,
+      "measure_mae_ft": 61.62,
+      "measure_mre": 0.4529,
+      "measure_within_tol_acc": 0.15,
+      "paired_compare_acc": 0.4,
+      "accuracy_by_difficulty": {
+        "easy": 0.4375,
+        "hard": 0.375,
+        "medium": 0.4167
+      }
+    }
+  }
+}

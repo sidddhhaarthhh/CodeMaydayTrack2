@@ -1,0 +1,101 @@
+{
+  "plan_id": "plan_002_medium_viol",
+  "compliant": false,
+  "violations": [
+    {
+      "id": "V001",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R1",
+      "measured_value": 239.0,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R1"
+      ],
+      "description": "Travel distance from R1 (239.0 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V002",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R2",
+      "measured_value": 221.0,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R2"
+      ],
+      "description": "Travel distance from R2 (221.0 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V003",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R3",
+      "measured_value": 203.0,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R3"
+      ],
+      "description": "Travel distance from R3 (203.0 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V004",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R6",
+      "measured_value": 239.0,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R6"
+      ],
+      "description": "Travel distance from R6 (239.0 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V005",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R7",
+      "measured_value": 221.0,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R7"
+      ],
+      "description": "Travel distance from R7 (221.0 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V006",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R8",
+      "measured_value": 203.0,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R8"
+      ],
+      "description": "Travel distance from R8 (203.0 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V007",
+      "type": "DOOR_SWING_OBSTRUCTION",
+      "location": "D_EX1",
+      "measured_value": 1.0,
+      "threshold": 0.0,
+      "unit": "inward_swing_flag",
+      "element_ids": [
+        "D_EX1"
+      ],
+      "description": "Exit door D_EX1 swings against egress direction (swing=neg, egress=pos)."
+    }
+  ],
+  "room_travel_distances_ft": {
+    "R1": 239.0,
+    "R2": 221.0,
+    "R3": 203.0,
+    "R4": 185.0,
+    "R5": 167.0,
+    "R6": 239.0,
+    "R7": 221.0,
+    "R8": 203.0,
+    "R9": 185.0
+  }
+}

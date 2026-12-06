@@ -1,0 +1,55 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.3.4, pluggy-1.7.0 -- C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\ASUS\codemayday
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.13.0
+collecting ... collected 16 items
+
+tests/test_generator.py::test_generated_pairs_match_intended_and_fixed_passes PASSED [  6%]
+tests/test_generator.py::test_generator_determinism PASSED               [ 12%]
+tests/test_mutation.py::test_mutation_check_passes PASSED                [ 18%]
+tests/test_mutation.py::test_breaking_rule_threshold_is_caught_by_tests PASSED [ 25%]
+tests/test_mutation.py::test_validate_dataset_logs_and_rejects_bad_plan PASSED [ 31%]
+tests/test_pipeline.py::test_parse_json_response_variants PASSED         [ 37%]
+tests/test_pipeline.py::test_full_end_to_end_cli_pipeline PASSED         [ 43%]
+tests/test_renderer.py::test_renderer_determinism_and_scale_bar_sanity PASSED [ 50%]
+tests/test_rules.py::test_clean_plan_passes PASSED                       [ 56%]
+tests/test_rules.py::test_travel_distance_violation PASSED               [ 62%]
+tests/test_rules.py::test_inward_exit_door_swing_violation PASSED        [ 68%]
+tests/test_rules.py::test_door_swing_corridor_intrusion_violation PASSED [ 75%]
+tests/test_rules.py::test_clearance_width_violations PASSED              [ 81%]
+tests/test_rules.py::test_dead_end_violations PASSED                     [ 87%]
+tests/test_smoke.py::test_configs_exist_and_parse PASSED                 [ 93%]
+tests/test_smoke.py::test_cli_subcommands_parse PASSED                   [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:64
+  C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:85
+  C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:89
+  C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_mathtext.py:45
+  C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+====================== 16 passed, 14 warnings in 12.05s =======================

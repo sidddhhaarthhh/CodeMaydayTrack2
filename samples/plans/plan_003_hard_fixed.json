@@ -1,0 +1,383 @@
+{
+  "plan_id": "plan_003_hard_fixed",
+  "seed": 4202,
+  "difficulty": "hard",
+  "width_ft": 108.0,
+  "height_ft": 42.0,
+  "rooms": [
+    {
+      "id": "R1",
+      "label": "Room 1",
+      "bounds": {
+        "x": 4.0,
+        "y": 24.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R2",
+      "label": "Room 2",
+      "bounds": {
+        "x": 20.0,
+        "y": 24.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R3",
+      "label": "Room 3",
+      "bounds": {
+        "x": 36.0,
+        "y": 24.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R4",
+      "label": "Room 4",
+      "bounds": {
+        "x": 52.0,
+        "y": 24.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R5",
+      "label": "Room 5",
+      "bounds": {
+        "x": 68.0,
+        "y": 24.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R6",
+      "label": "Room 6",
+      "bounds": {
+        "x": 4.0,
+        "y": 4.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R7",
+      "label": "Room 7",
+      "bounds": {
+        "x": 20.0,
+        "y": 4.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R8",
+      "label": "Room 8",
+      "bounds": {
+        "x": 36.0,
+        "y": 4.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R9",
+      "label": "Room 9",
+      "bounds": {
+        "x": 52.0,
+        "y": 4.0,
+        "w": 16.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    }
+  ],
+  "corridors": [
+    {
+      "id": "C1",
+      "bounds": {
+        "x": 4.0,
+        "y": 18.0,
+        "w": 90.0,
+        "h": 6.0
+      },
+      "axis": "horizontal",
+      "is_dead_end": false,
+      "dead_end_length_ft": 0.0
+    }
+  ],
+  "doors": [
+    {
+      "id": "D1",
+      "position": {
+        "x": 12.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R1",
+      "to_id": "C1"
+    },
+    {
+      "id": "D2",
+      "position": {
+        "x": 28.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R2",
+      "to_id": "C1"
+    },
+    {
+      "id": "D3",
+      "position": {
+        "x": 44.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R3",
+      "to_id": "C1"
+    },
+    {
+      "id": "D4",
+      "position": {
+        "x": 60.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R4",
+      "to_id": "C1"
+    },
+    {
+      "id": "D5",
+      "position": {
+        "x": 76.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R5",
+      "to_id": "C1"
+    },
+    {
+      "id": "D6",
+      "position": {
+        "x": 12.0,
+        "y": 18.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "neg",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R6",
+      "to_id": "C1"
+    },
+    {
+      "id": "D7",
+      "position": {
+        "x": 28.0,
+        "y": 18.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "neg",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R7",
+      "to_id": "C1"
+    },
+    {
+      "id": "D8",
+      "position": {
+        "x": 44.0,
+        "y": 18.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "neg",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R8",
+      "to_id": "C1"
+    },
+    {
+      "id": "D9",
+      "position": {
+        "x": 60.0,
+        "y": 18.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "neg",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R9",
+      "to_id": "C1"
+    },
+    {
+      "id": "D_EX1",
+      "position": {
+        "x": 94.0,
+        "y": 21.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "vertical",
+      "swing_side": "pos",
+      "is_exit_door": true,
+      "egress_direction": "pos",
+      "from_id": "C1",
+      "to_id": "OUT"
+    }
+  ],
+  "exits": [
+    {
+      "id": "EX1",
+      "position": {
+        "x": 94.0,
+        "y": 21.0
+      },
+      "door_id": "D_EX1"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "F1",
+      "kind": "chair",
+      "bounds": {
+        "x": 10.0,
+        "y": 29.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F2",
+      "kind": "chair",
+      "bounds": {
+        "x": 26.0,
+        "y": 29.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F3",
+      "kind": "chair",
+      "bounds": {
+        "x": 42.0,
+        "y": 29.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F4",
+      "kind": "table",
+      "bounds": {
+        "x": 58.0,
+        "y": 29.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F5",
+      "kind": "table",
+      "bounds": {
+        "x": 74.0,
+        "y": 29.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F6",
+      "kind": "table",
+      "bounds": {
+        "x": 10.0,
+        "y": 9.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F7",
+      "kind": "chair",
+      "bounds": {
+        "x": 26.0,
+        "y": 9.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F8",
+      "kind": "table",
+      "bounds": {
+        "x": 42.0,
+        "y": 9.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    },
+    {
+      "id": "F9",
+      "kind": "table",
+      "bounds": {
+        "x": 58.0,
+        "y": 9.5,
+        "w": 4.0,
+        "h": 3.0
+      }
+    }
+  ],
+  "intended_violations": [],
+  "paired_with": "plan_003_hard_viol",
+  "metadata": {
+    "preset": {
+      "room_count_min": 8,
+      "room_count_max": 12,
+      "simultaneous_violations_min": 2,
+      "simultaneous_violations_max": 3,
+      "scale_bar_style": "metric",
+      "rotation_deg": 15.0,
+      "label_density": "minimal",
+      "scan_noise_std": 10.0,
+      "blur_radius": 0.9,
+      "line_weight_jitter": 0.5,
+      "distractor_furniture": true
+    }
+  }
+}

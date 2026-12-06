@@ -1,0 +1,86 @@
+{
+  "plan_id": "plan_001_easy_viol",
+  "compliant": false,
+  "violations": [
+    {
+      "id": "V001",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R1",
+      "measured_value": 241.65,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R1"
+      ],
+      "description": "Travel distance from R1 (241.7 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V002",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R2",
+      "measured_value": 227.65,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R2"
+      ],
+      "description": "Travel distance from R2 (227.7 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V003",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R3",
+      "measured_value": 213.65,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R3"
+      ],
+      "description": "Travel distance from R3 (213.7 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V004",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R4",
+      "measured_value": 241.65,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R4"
+      ],
+      "description": "Travel distance from R4 (241.7 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V005",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R5",
+      "measured_value": 227.65,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R5"
+      ],
+      "description": "Travel distance from R5 (227.7 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V006",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R6",
+      "measured_value": 213.65,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R6"
+      ],
+      "description": "Travel distance from R6 (213.7 ft) exceeds limit (200.0 ft)."
+    }
+  ],
+  "room_travel_distances_ft": {
+    "R1": 241.65,
+    "R2": 227.65,
+    "R3": 213.65,
+    "R4": 241.65,
+    "R5": 227.65,
+    "R6": 213.65
+  }
+}

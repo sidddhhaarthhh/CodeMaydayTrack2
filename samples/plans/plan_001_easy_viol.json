@@ -1,0 +1,219 @@
+{
+  "plan_id": "plan_001_easy_viol",
+  "seed": 4200,
+  "difficulty": "easy",
+  "width_ft": 244.0,
+  "height_ft": 42.0,
+  "rooms": [
+    {
+      "id": "R1",
+      "label": "Room 1",
+      "bounds": {
+        "x": 4.0,
+        "y": 24.0,
+        "w": 14.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R2",
+      "label": "Room 2",
+      "bounds": {
+        "x": 18.0,
+        "y": 24.0,
+        "w": 14.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R3",
+      "label": "Room 3",
+      "bounds": {
+        "x": 32.0,
+        "y": 24.0,
+        "w": 14.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R4",
+      "label": "Room 4",
+      "bounds": {
+        "x": 4.0,
+        "y": 4.0,
+        "w": 14.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R5",
+      "label": "Room 5",
+      "bounds": {
+        "x": 18.0,
+        "y": 4.0,
+        "w": 14.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    },
+    {
+      "id": "R6",
+      "label": "Room 6",
+      "bounds": {
+        "x": 32.0,
+        "y": 4.0,
+        "w": 14.0,
+        "h": 14.0
+      },
+      "requires_two_exits": false
+    }
+  ],
+  "corridors": [
+    {
+      "id": "C1",
+      "bounds": {
+        "x": 4.0,
+        "y": 18.0,
+        "w": 230.0,
+        "h": 6.0
+      },
+      "axis": "horizontal",
+      "is_dead_end": false,
+      "dead_end_length_ft": 0.0
+    }
+  ],
+  "doors": [
+    {
+      "id": "D1",
+      "position": {
+        "x": 11.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R1",
+      "to_id": "C1"
+    },
+    {
+      "id": "D2",
+      "position": {
+        "x": 25.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R2",
+      "to_id": "C1"
+    },
+    {
+      "id": "D3",
+      "position": {
+        "x": 39.0,
+        "y": 24.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "pos",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R3",
+      "to_id": "C1"
+    },
+    {
+      "id": "D4",
+      "position": {
+        "x": 11.0,
+        "y": 18.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "neg",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R4",
+      "to_id": "C1"
+    },
+    {
+      "id": "D5",
+      "position": {
+        "x": 25.0,
+        "y": 18.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "neg",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R5",
+      "to_id": "C1"
+    },
+    {
+      "id": "D6",
+      "position": {
+        "x": 39.0,
+        "y": 18.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "horizontal",
+      "swing_side": "neg",
+      "is_exit_door": false,
+      "egress_direction": null,
+      "from_id": "R6",
+      "to_id": "C1"
+    },
+    {
+      "id": "D_EX1",
+      "position": {
+        "x": 234.0,
+        "y": 21.0
+      },
+      "width_ft": 3.0,
+      "wall_axis": "vertical",
+      "swing_side": "pos",
+      "is_exit_door": true,
+      "egress_direction": "pos",
+      "from_id": "C1",
+      "to_id": "OUT"
+    }
+  ],
+  "exits": [
+    {
+      "id": "EX1",
+      "position": {
+        "x": 234.0,
+        "y": 21.0
+      },
+      "door_id": "D_EX1"
+    }
+  ],
+  "furniture": [],
+  "intended_violations": [
+    "TRAVEL_DISTANCE"
+  ],
+  "paired_with": "plan_001_easy_fixed",
+  "metadata": {
+    "preset": {
+      "room_count_min": 4,
+      "room_count_max": 6,
+      "simultaneous_violations_min": 1,
+      "simultaneous_violations_max": 1,
+      "scale_bar_style": "imperial",
+      "rotation_deg": 0.0,
+      "label_density": "full",
+      "scan_noise_std": 0.0,
+      "blur_radius": 0.0,
+      "line_weight_jitter": 0.0,
+      "distractor_furniture": false
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "plan_id": "plan_003_hard_fixed",
+  "compliant": true,
+  "violations": [],
+  "room_travel_distances_ft": {
+    "R1": 101.12,
+    "R2": 85.12,
+    "R3": 69.12,
+    "R4": 53.12,
+    "R5": 37.12,
+    "R6": 101.12,
+    "R7": 85.12,
+    "R8": 69.12,
+    "R9": 53.12
+  }
+}

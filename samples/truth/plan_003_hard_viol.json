@@ -1,0 +1,101 @@
+{
+  "plan_id": "plan_003_hard_viol",
+  "compliant": false,
+  "violations": [
+    {
+      "id": "V001",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R1",
+      "measured_value": 239.23,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R1"
+      ],
+      "description": "Travel distance from R1 (239.2 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V002",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R2",
+      "measured_value": 223.23,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R2"
+      ],
+      "description": "Travel distance from R2 (223.2 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V003",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R3",
+      "measured_value": 207.23,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R3"
+      ],
+      "description": "Travel distance from R3 (207.2 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V004",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R6",
+      "measured_value": 239.23,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R6"
+      ],
+      "description": "Travel distance from R6 (239.2 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V005",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R7",
+      "measured_value": 223.23,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R7"
+      ],
+      "description": "Travel distance from R7 (223.2 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V006",
+      "type": "TRAVEL_DISTANCE",
+      "location": "R8",
+      "measured_value": 207.23,
+      "threshold": 200.0,
+      "unit": "ft",
+      "element_ids": [
+        "R8"
+      ],
+      "description": "Travel distance from R8 (207.2 ft) exceeds limit (200.0 ft)."
+    },
+    {
+      "id": "V007",
+      "type": "CLEARANCE_WIDTH",
+      "location": "C1",
+      "measured_value": 26.52,
+      "threshold": 44.0,
+      "unit": "in",
+      "element_ids": [
+        "C1"
+      ],
+      "description": "Corridor C1 clear width (26.5 in) is below minimum (44.0 in)."
+    }
+  ],
+  "room_travel_distances_ft": {
+    "R1": 239.23,
+    "R2": 223.23,
+    "R3": 207.23,
+    "R4": 191.23,
+    "R5": 175.23,
+    "R6": 239.23,
+    "R7": 223.23,
+    "R8": 207.23,
+    "R9": 191.23
+  }
+}
